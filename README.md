@@ -1,3 +1,4 @@
+<img src="WhatsApp Image 2026-11-28 at 1.08.56 PM.jpeg" width="100%" />
 Hi, I'm Rakshita 👋
 
 🎓 2nd Year Engineering Student | Artificial Intelligence & Machine Learning
