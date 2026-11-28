@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Rakshita 👋
 
-<!--
-**Rakshita-d/Rakshita-d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 2nd Year Engineering Student | Artificial Intelligence & Machine Learning
 
-Here are some ideas to get you started:
+I'm passionate about programming, problem-solving, and building projects using Python. I'm currently learning Data Structures & Algorithms and exploring AI/ML technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Tech Stack
+
+- Python
+- Java
+- C
+- HTML & CSS
+- SQL (Learning)
+
+🚀 Projects
+
+- FraudShield AI – Financial fraud risk analyzer project.
+- Ecommerce Product Scraper – Extracts product names and prices using Python, Requests, and BeautifulSoup.
+
+📚 Currently Learning
+
+- Data Structures & Algorithms
+- Machine Learning
+- Python development
+- Problem solving on LeetCode
+
+🎯 Goals
+
+- Become an AI/ML Engineer
+- Build real-world projects
+- Contribute to open source
+- Improve coding and problem-solving skills
+
+📫 Connect with me
+
+- GitHub: "@Rakshita-d" (https://github.com/Rakshita-d)
+
+---
+
+Learning, building, and improving every day. 🌱
+
